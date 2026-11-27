@@ -1,10 +1,10 @@
 {
   "mainAssemblyName": "fitclothing",
   "resources": {
-    "hash": "sha256-OgduGgEI18sT4oKwUm+6GRjFxLzg68QTIJz7k6MsCzg=",
+    "hash": "sha256-XI8CJcFzWK+0Poo3YrvYbUtQ6JXOYWhSUCthw7AR+Lc=",
     "fingerprinting": {
       "FITClothing.Shared.dojab9izxf.wasm": "FITClothing.Shared.wasm",
-      "fitclothing.66o7nzv90c.wasm": "fitclothing.wasm",
+      "fitclothing.ah2eidk7lv.wasm": "fitclothing.wasm",
       "Microsoft.AspNetCore.Components.Forms.9cufk1yft4.wasm": "Microsoft.AspNetCore.Components.Forms.wasm",
       "Microsoft.AspNetCore.Components.7ogcew9a56.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Web.6gt7ymoca7.wasm": "Microsoft.AspNetCore.Components.Web.wasm",
@@ -33,7 +33,7 @@
       "System.ComponentModel.Primitives.oyad1pbc2n.wasm": "System.ComponentModel.Primitives.wasm",
       "System.ComponentModel.TypeConverter.6eqi37y716.wasm": "System.ComponentModel.TypeConverter.wasm",
       "System.ComponentModel.7celnv3t3i.wasm": "System.ComponentModel.wasm",
-      "System.Console.l3kpnv7i50.wasm": "System.Console.wasm",
+      "System.Console.t3nb8ylbfg.wasm": "System.Console.wasm",
       "System.Diagnostics.DiagnosticSource.38nxtv1osa.wasm": "System.Diagnostics.DiagnosticSource.wasm",
       "System.Diagnostics.Tracing.33nyt3ra4j.wasm": "System.Diagnostics.Tracing.wasm",
       "System.IO.Pipelines.3kh8l1hf6o.wasm": "System.IO.Pipelines.wasm",
@@ -88,7 +88,7 @@
     },
     "assembly": {
       "FITClothing.Shared.dojab9izxf.wasm": "sha256-4+6f2oYFtB78bbZJA6w2Rb0tJZ4ylc+D5Vl4p0n78IM=",
-      "fitclothing.66o7nzv90c.wasm": "sha256-Hoka1fKWuokKyAO9BTG3jQtYkK83Cro+sYRDMj9WGPE=",
+      "fitclothing.ah2eidk7lv.wasm": "sha256-8lWcrhW8/KnhgbmXjqLbJNMZxeMvHHkjF7UY/U2ZOUI=",
       "Microsoft.AspNetCore.Components.Forms.9cufk1yft4.wasm": "sha256-p6DWDdsL/qrUaz7jhKkWOX6o8RTQ7dKD/d4bASrdkU8=",
       "Microsoft.AspNetCore.Components.7ogcew9a56.wasm": "sha256-mcLYLW1KOKiGoMHLOKvAhNSO3dcHCw47gjjpAg+gHFg=",
       "Microsoft.AspNetCore.Components.Web.6gt7ymoca7.wasm": "sha256-1orx4cdkSdVe5DMtwJqQEbGaNKOk4cIWALjATI3tIhw=",
@@ -117,7 +117,7 @@
       "System.ComponentModel.Primitives.oyad1pbc2n.wasm": "sha256-wM3Lpwj3PvUnkryB9ifluWolRxzv744/1SS5aVKQ0jQ=",
       "System.ComponentModel.TypeConverter.6eqi37y716.wasm": "sha256-4mquG/mXIzWlJ5iVyVajJRgUzUaPTUTe4W+Jkh0KlYE=",
       "System.ComponentModel.7celnv3t3i.wasm": "sha256-KQGUDFCc4qSHISJThX7qbRFp5nOi+vVf6coW4AmcO9o=",
-      "System.Console.l3kpnv7i50.wasm": "sha256-AXUoJz5/zuxF9wY90Xxp9ZNoHAeaRDErOnp3Th5Ojcc=",
+      "System.Console.t3nb8ylbfg.wasm": "sha256-uSm3QoCL3xUqk1cDdjRAEk0MRo+tGJuqy8QMAbR5UXc=",
       "System.Diagnostics.DiagnosticSource.38nxtv1osa.wasm": "sha256-LeOtUmuveXOHtzKJGWrS0kudE6VKQlEAvyN0nbpvrV0=",
       "System.Diagnostics.Tracing.33nyt3ra4j.wasm": "sha256-XwKFGe6vQq5DcWYAGYgc54JfSpqkNoQcYFy/TEYp8WU=",
       "System.IO.Pipelines.3kh8l1hf6o.wasm": "sha256-47N2ckfT+7tPAgSsqM/nyb9+Njatu90CEq3FkNWKZu8=",

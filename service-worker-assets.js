@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "oM2x2DnQ",
+  "version": "jvljQKxx",
   "assets": [
     {
       "hash": "sha256-4+6f2oYFtB78bbZJA6w2Rb0tJZ4ylc+D5Vl4p0n78IM=",
@@ -118,8 +118,8 @@ self.assetsManifest = {
       "url": "_framework/System.ComponentModel.TypeConverter.6eqi37y716.wasm"
     },
     {
-      "hash": "sha256-AXUoJz5/zuxF9wY90Xxp9ZNoHAeaRDErOnp3Th5Ojcc=",
-      "url": "_framework/System.Console.l3kpnv7i50.wasm"
+      "hash": "sha256-uSm3QoCL3xUqk1cDdjRAEk0MRo+tGJuqy8QMAbR5UXc=",
+      "url": "_framework/System.Console.t3nb8ylbfg.wasm"
     },
     {
       "hash": "sha256-LeOtUmuveXOHtzKJGWrS0kudE6VKQlEAvyN0nbpvrV0=",
@@ -226,7 +226,7 @@ self.assetsManifest = {
       "url": "_framework/System.pvl3sv0rb6.wasm"
     },
     {
-      "hash": "sha256-uHd3g/JzBCoTSrB4Z0GBTmNt+OVci+Wf7Gu71/7ElB8=",
+      "hash": "sha256-mIwnJhO1VbVG/DdatCrJLqBf+1orPPpszNgpXtwS50c=",
       "url": "_framework/blazor.boot.json"
     },
     {
@@ -250,8 +250,8 @@ self.assetsManifest = {
       "url": "_framework/dotnet.runtime.33y5wagaqd.js"
     },
     {
-      "hash": "sha256-Hoka1fKWuokKyAO9BTG3jQtYkK83Cro+sYRDMj9WGPE=",
-      "url": "_framework/fitclothing.66o7nzv90c.wasm"
+      "hash": "sha256-8lWcrhW8/KnhgbmXjqLbJNMZxeMvHHkjF7UY/U2ZOUI=",
+      "url": "_framework/fitclothing.ah2eidk7lv.wasm"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -290,7 +290,7 @@ self.assetsManifest = {
       "url": "assets/images/promotions/workwear.png"
     },
     {
-      "hash": "sha256-ORPAHNzpq3Az2ThSSVELbNYQzQIsUeDK5JSf/icuo5M=",
+      "hash": "sha256-RhH1n+xQfruXoPNmurATb0NcD7nZxe2yahkmRzp4CnQ=",
       "url": "css/site.css"
     },
     {
