@@ -1,10 +1,10 @@
 {
   "mainAssemblyName": "fitclothing",
   "resources": {
-    "hash": "sha256-XI8CJcFzWK+0Poo3YrvYbUtQ6JXOYWhSUCthw7AR+Lc=",
+    "hash": "sha256-LG3RljiOBsK40qX/8FsufaMej7PI8ATqjpwYZxRDu50=",
     "fingerprinting": {
       "FITClothing.Shared.dojab9izxf.wasm": "FITClothing.Shared.wasm",
-      "fitclothing.ah2eidk7lv.wasm": "fitclothing.wasm",
+      "fitclothing.mx0ymm0l3z.wasm": "fitclothing.wasm",
       "Microsoft.AspNetCore.Components.Forms.9cufk1yft4.wasm": "Microsoft.AspNetCore.Components.Forms.wasm",
       "Microsoft.AspNetCore.Components.7ogcew9a56.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Web.6gt7ymoca7.wasm": "Microsoft.AspNetCore.Components.Web.wasm",
@@ -88,7 +88,7 @@
     },
     "assembly": {
       "FITClothing.Shared.dojab9izxf.wasm": "sha256-4+6f2oYFtB78bbZJA6w2Rb0tJZ4ylc+D5Vl4p0n78IM=",
-      "fitclothing.ah2eidk7lv.wasm": "sha256-8lWcrhW8/KnhgbmXjqLbJNMZxeMvHHkjF7UY/U2ZOUI=",
+      "fitclothing.mx0ymm0l3z.wasm": "sha256-xpiPMibm2yH1FRKEkY1B6L+wczad7e53RRvpxGZVsGM=",
       "Microsoft.AspNetCore.Components.Forms.9cufk1yft4.wasm": "sha256-p6DWDdsL/qrUaz7jhKkWOX6o8RTQ7dKD/d4bASrdkU8=",
       "Microsoft.AspNetCore.Components.7ogcew9a56.wasm": "sha256-mcLYLW1KOKiGoMHLOKvAhNSO3dcHCw47gjjpAg+gHFg=",
       "Microsoft.AspNetCore.Components.Web.6gt7ymoca7.wasm": "sha256-1orx4cdkSdVe5DMtwJqQEbGaNKOk4cIWALjATI3tIhw=",
