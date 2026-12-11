@@ -1,25 +1,25 @@
 self.assetsManifest = {
-  "version": "wtJZvmdP",
+  "version": "IhzZy4h6",
   "assets": [
     {
-      "hash": "sha256-4+6f2oYFtB78bbZJA6w2Rb0tJZ4ylc+D5Vl4p0n78IM=",
-      "url": "_framework/FITClothing.Shared.dojab9izxf.wasm"
+      "hash": "sha256-QQl/E9J49uCPX/dwuJ3ChpAllkDzzX9+YYxDs0VeV8I=",
+      "url": "_framework/FITClothing.Shared.bls0msqscc.wasm"
     },
     {
-      "hash": "sha256-mcLYLW1KOKiGoMHLOKvAhNSO3dcHCw47gjjpAg+gHFg=",
-      "url": "_framework/Microsoft.AspNetCore.Components.7ogcew9a56.wasm"
+      "hash": "sha256-5N7iCTO2sJX4WxTkeaQuw+ze4SJYgE/WC6onJoTtNlQ=",
+      "url": "_framework/Microsoft.AspNetCore.Components.4eaicobesx.wasm"
     },
     {
       "hash": "sha256-p6DWDdsL/qrUaz7jhKkWOX6o8RTQ7dKD/d4bASrdkU8=",
       "url": "_framework/Microsoft.AspNetCore.Components.Forms.9cufk1yft4.wasm"
     },
     {
-      "hash": "sha256-1orx4cdkSdVe5DMtwJqQEbGaNKOk4cIWALjATI3tIhw=",
-      "url": "_framework/Microsoft.AspNetCore.Components.Web.6gt7ymoca7.wasm"
+      "hash": "sha256-UEfYz+MR+Wi9G95TxbIK/0+hv14Itni2iWuD1MlQV4w=",
+      "url": "_framework/Microsoft.AspNetCore.Components.Web.oq7ua3wgs8.wasm"
     },
     {
-      "hash": "sha256-rfLSvQs0z3TC3Llcm+wMbvrv7P6P/4z7VzDbdKT3vtk=",
-      "url": "_framework/Microsoft.AspNetCore.Components.WebAssembly.bu53lm84l0.wasm"
+      "hash": "sha256-4CG9KMh5vKFCBKKiG/cchAPO9yN/DQJOMr1d9HW1gl4=",
+      "url": "_framework/Microsoft.AspNetCore.Components.WebAssembly.ggtvbw9y0b.wasm"
     },
     {
       "hash": "sha256-k4+iQ7Ysv43ObBnOG2Y2vN0j57toDeNAr6TfDyO1CdM=",
@@ -154,8 +154,8 @@ self.assetsManifest = {
       "url": "_framework/System.Net.Http.Json.5rk5ha3057.wasm"
     },
     {
-      "hash": "sha256-/mDJJ5ALxTkAELqQIkQJjGgpc3n4i2tDNgP00VYrnTw=",
-      "url": "_framework/System.Net.Http.u0ucekqc2k.wasm"
+      "hash": "sha256-9uG8oqF7Ku5LfVaJhOCpNH0e1TodwnANVaKRex5+h4g=",
+      "url": "_framework/System.Net.Http.e653xthtr4.wasm"
     },
     {
       "hash": "sha256-fn1GiyfNOvcWCOdlFA1I0/F59xxyS5MiSRQWtLdUKrM=",
@@ -226,7 +226,7 @@ self.assetsManifest = {
       "url": "_framework/System.pvl3sv0rb6.wasm"
     },
     {
-      "hash": "sha256-O/ZXVpLcAoHqoj4sWTAF19Rk9jAk3BYvj972tGyl85U=",
+      "hash": "sha256-jWVcuE+sfH9cA0L8myYvR8N6vXkK4rtaa31T8xnkj/c=",
       "url": "_framework/blazor.boot.json"
     },
     {
@@ -250,8 +250,8 @@ self.assetsManifest = {
       "url": "_framework/dotnet.runtime.33y5wagaqd.js"
     },
     {
-      "hash": "sha256-xpiPMibm2yH1FRKEkY1B6L+wczad7e53RRvpxGZVsGM=",
-      "url": "_framework/fitclothing.mx0ymm0l3z.wasm"
+      "hash": "sha256-VZUfCo0qIE/062UvhNTKVNV7MApVL5pvQa3CUjKd+lE=",
+      "url": "_framework/fitclothing.vj6emr3g28.wasm"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -270,27 +270,7 @@ self.assetsManifest = {
       "url": "assets/images/logo/fitclothing-logo.png"
     },
     {
-      "hash": "sha256-qs5j34cgbEobt7aUYtMrrXslDMmDjH8s58Ii4hdcMfw=",
-      "url": "assets/images/promotions/best-sellers.png"
-    },
-    {
-      "hash": "sha256-NBzCBMTw8KdCKWaTZmtF3mkCe6G3XGWUUe8QCXD42zQ=",
-      "url": "assets/images/promotions/holiday-collection.png"
-    },
-    {
-      "hash": "sha256-+73JHgdIo7K5rz8VC2vOjvqOA+8SJfduuJHq1sYVJ9Q=",
-      "url": "assets/images/promotions/new-arrivals.png"
-    },
-    {
-      "hash": "sha256-qRb9+ZVYssKdTvg0M54ETJPb1DEEFQbbfF9wq4Fk0BI=",
-      "url": "assets/images/promotions/staff-picks.png"
-    },
-    {
-      "hash": "sha256-ccLjYoYucQzEzR720sZV4jhSAGyEuoUyCA3EIrZ/HKI=",
-      "url": "assets/images/promotions/workwear.png"
-    },
-    {
-      "hash": "sha256-HtuXDq/au3HuIL3wWp88p9rqe4uSDqKU9uw93j9yEYI=",
+      "hash": "sha256-OLNVyJj2CH4xENvmvqE6zTY+YKEk3p2PLiPYU/LuRx0=",
       "url": "css/site.css"
     },
     {
